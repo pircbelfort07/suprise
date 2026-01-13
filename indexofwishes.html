@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Zainab Didi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="background-container"></div>
+    <audio id="backgroundMusic" loop src="magical_music.mp3"></audio>
+
+    <!-- STEP 1 -->
+    <div class="step active" id="step1">
+        <div class="gift-container" id="giftContainer">
+            <div class="gift-box">
+                <div class="gift-lid"></div>
+                <div class="gift-bow"></div>
+            </div>
+            <p class="instruction-text">This is made for you 💖</p>
+        </div>
+    </div>
+
+    <!-- STEP 2 -->
+    <div class="step" id="step2">
+        <div class="key-container" id="keyContainer">
+            <svg id="animatedKey" class="key-svg" viewBox="0 0 100 100">
+                <path d="M60,20 Q50,10 40,20 T20,20 Q10,25 20,30 T40,30 Q50,35 40,40 L40,70 L35,75 L35,80 L40,85 L45,80 L45,75 L40,70"
+                      stroke-width="5" stroke-linecap="round" fill="none"/>
+            </svg>
+            <p class="instruction-text">A little surprise inside…</p>
+        </div>
+    </div>
+
+    <!-- STEP 3 -->
+    <div class="step" id="step3">
+        <div class="storybook-container" id="storybookContainer">
+            <div class="book">
+
+                <!-- BOOK COVER -->
+                <div class="book-cover" id="bookCover">
+                    <div class="cover-front">
+                        <h2 class="book-title">For You</h2>
+                    </div>
+                    <div class="cover-back"></div>
+                </div>
+
+                <!-- PAGE 1 -->
+                <div class="page" id="page1">
+                    <div class="page-front">
+                        <p class="page-text">
+                            By Faheem<br>
+                            to Zainab Diddy
+                        </p>
+                    </div>
+                    <div class="page-back"></div>
+                </div>
+
+                <!-- PAGE 2 (SUSPENSE) -->
+                <div class="page" id="page2">
+                    <div class="page-front">
+                        <p class="page-text">I wanted say.....</p>
+                    </div>
+                    <div class="page-back"></div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- FINAL STEP -->
+    <div class="step" id="step5">
+        <div class="finale-container">
+            <div class="finale-card">
+                <h1 class="finale-greeting">Congratulations!</h1>
+                <h2 class="finale-name">Zainab Didi</h2>
+                <p class="finale-wish">
+                    On completing your 12th journey.<br><br>
+                    You scored ___ / 500<br><br>
+                    I am so proud of you 💖
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
